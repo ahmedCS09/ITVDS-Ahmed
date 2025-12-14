@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import favIcon from '../assets/tvsLogo.png';
 import CompressedSB from './CompressedSB.jsx';
-import MobilSB from './MobilSB.jsx';
 import Sidebar from './Sidebar.jsx';
 
 /* ------------------ STYLES ------------------ */
@@ -49,7 +48,6 @@ function UserDashboard() {
       ) : (
         <Sidebar open={isSBOpen} setOpen={setIsSBOpen} className="hidden sm:block" />
       )}
-      {isMobile && <MobilSB />}
 
       {/* MAIN CONTENT */}
       <div style={{ flex: 1, color: STYLES.LIGHT_TEXT }}>

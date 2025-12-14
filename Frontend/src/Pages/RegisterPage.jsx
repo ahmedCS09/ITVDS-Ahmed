@@ -24,7 +24,7 @@ useEffect(() => {
     return (
         <>
             <link rel="icon" href={favIcon}></link>
-            <div className='parentMost w-screen min-h-screen flex flex-col items-center justify-between gap-8 p-8' style={{
+            <div className='parentMost w-screen min-h-screen flex flex-col items-center justify-center gap-20 sm:gap-24 p-4 sm:p-8' style={{
                 backgroundImage: `url(${bgImage})`, backgroundSize: 'contain', backgroundColor: 'rgba(0,0,0,0.75)', backgroundBlendMode: 'multiply'
             }}>
                 <style>{`

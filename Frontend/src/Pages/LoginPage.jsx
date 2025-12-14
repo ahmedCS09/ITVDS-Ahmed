@@ -24,7 +24,7 @@ useEffect(() => {
     return (
         <>
             <link rel="icon" href={favIcon}></link>
-            <div className='parentMost w-screen min-h-screen flex flex-col items-center justify-between gap-8 p-8' style={{
+            <div className='parentMost w-screen min-h-screen flex flex-col items-center justify-center gap-20 sm:gap-24 p-4 sm:p-8' style={{
                 backgroundImage: `url(${bgImage})`, backgroundSize: 'contain', backgroundColor: 'rgba(0,0,0,0.75)', backgroundBlendMode: 'multiply'
             }}>
                 <style>{`
@@ -54,10 +54,8 @@ h1 {
                         <h2 className='text-2xl sm:text-4xl mx-4 font-semibold inline text-center text-white p-6 tracking-wider'>Sign in to TVS</h2>
                         <form action="" className='w-[67%] h-1/2 flex flex-col items-center justify-center gap-6'>
                             <div className='grid grid-cols-1 gap-3 w-full'>
-                                <input type="text" className='placeholder:text-[#BFBCBC] px-2 text-xs py-1 border border-2 rounded h-auto border-[#BFBCBC]' placeholder='Full Name As Per CNIC' />
                                 <input type="text" className='border border-2 rounded h-auto text-xs py-1 border-[#BFBCBC] placeholder:text-[#BFBCBC] px-2' placeholder='Email Address' />
-                                <input type="text" className='placeholder:text-[#BFBCBC] text-xs py-1  px-2 border border-2 rounded h-auto border-[#BFBCBC]' placeholder='CNIC Number' />
-                                <input type="text" className='placeholder:text-[#BFBCBC] text-xs py-1  px-2 border border-2 rounded h-auto border-[#BFBCBC]' placeholder='Mobile Number' />
+                                <input type="text" className='border border-2 rounded h-auto text-xs py-1 border-[#BFBCBC] placeholder:text-[#BFBCBC] px-2' placeholder='Password' />
                             </div>
                             <button type='submit' className='placeholder:text-[#BFBCBC] px-2 border-white border bg-white rounded-3xl px-16 font-semibold'>Login</button>
                         </form>

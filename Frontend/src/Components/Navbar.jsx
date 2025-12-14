@@ -8,16 +8,15 @@ import { faBell } from '@fortawesome/free-regular-svg-icons'
 import { faUser } from '@fortawesome/free-solid-svg-icons';
 import Clock from './Clock';
 import { useEffect, useState } from 'react';
-import useModal from '../Context/modalContext';
+import { useLocation } from 'react-router-dom';
 
 function Navbar() {
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(window.innerWidth < 640)
+  const location = useLocation()
 
-  const selectedViolations = useModal((state) => state.selectedViolations)
-  const openViolations = useModal((state) => state.openViolations)
-  const closeViolations = useModal((state) => state.closeViolations)
+  const isLandingPage = location.pathname === '/'
 
   useEffect(() => {
     const handleResize = () => {
@@ -98,7 +97,7 @@ function Navbar() {
                 <div className="flex">
                   {/* Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" */}
                   {
-                    selectedViolations &&
+                    isLandingPage &&
                     <>
                       <a
                         href="#home"
@@ -186,12 +185,12 @@ function Navbar() {
             >
               Login
             </Link>
-            <NavLink onClick={() => openViolations()} to='/admin-dashboard' className={({ isActive }) => `active ${isActive ? 'bg-[#6B6B6B]' : 'hover:bg-white/10'} flex items-center gap-2 p-2 rounded-lg hover:scale-100 !important px-4 text-white`}>
+            <NavLink to='/admin-dashboard' className={({ isActive }) => `active ${isActive ? 'bg-[#6B6B6B]' : 'hover:bg-white/10'} flex items-center gap-2 p-2 rounded-lg hover:scale-100 !important px-4 text-white`}>
               <FontAwesomeIcon icon={faList} />
               Dashboard
             </NavLink>
 
-            <NavLink onClick={() => closeViolations()} to='/violations' className={({ isActive }) => `active ${isActive ? 'bg-[#6B6B6B]' : 'hover:bg-white/10'} flex items-center gap-2 p-2 rounded-lg hover:scale-100 !important px-4 text-white`}>
+            <NavLink to='/violations' className={({ isActive }) => `active ${isActive ? 'bg-[#6B6B6B]' : 'hover:bg-white/10'} flex items-center gap-2 p-2 rounded-lg hover:scale-100 !important px-4 text-white`}>
               <FontAwesomeIcon icon={faHandPaper} />
               Violations
             </NavLink>

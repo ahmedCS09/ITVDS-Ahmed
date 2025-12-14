@@ -4,7 +4,6 @@ import BarChart1 from './Barchart1.jsx';
 import PieChart1 from './Piechart1.jsx';
 import favIcon from '../assets/tvsLogo.png'
 import CompressedSB from './CompressedSB.jsx';
-import MobilSB from './MobilSB.jsx';
 
 function AdminDashboard() {
 
