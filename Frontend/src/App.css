@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+button, a {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+button:hover, a:hover {
+  transform: scale(1.05);
+}
+.active:hover
+{
+  transform: scale(1);
+}
+.active{
+  cursor: default;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(0.75)
+}
+
+/*MEDIA QUERIES*/
+@media (max-width: 367px) {
+
+  .heading-div,
+  .animated-heading {
+    transform: scale(0.7);
+  }
+
+  .member-div {
+    width: auto;
+  }
+  .inputBox {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+@media (max-width: 200px) {
+
+  .heading-div,
+  .animated-heading {
+    transform: scale(0.5);
+  }
+}
+@media (max-width: 900px) {
+
+  .inputBox input {
+    font-size: xx-small;
+  }
+}
+@media (min-width: 576px) and (max-width: 800px){
+
+  #homeAnchor, #teamAnchor, #featuresAnchor, #loginAnchor {
+    transform: scale(0.8);
+  }
+}
+@media (max-width: 1492px) {
+
+  .box {
+    height: auto
+  }
+}
